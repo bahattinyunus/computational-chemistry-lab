@@ -1,0 +1,42 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & packaging
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Computational chemistry intermediates & trajectories
+*.chk
+*.fchk
+*.cube
+*.wfn
+*.gbw
+*.dcd
+*.xtc
+*.trr
+*.traj
+*.log
+*.out
+tmp/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
